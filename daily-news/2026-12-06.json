@@ -1,0 +1,79 @@
+{
+  "format": "wakuwaku-daily-news-v1",
+  "date": "2026-12-06",
+  "label": "2026年12月6日号",
+  "articles": [
+    {
+      "id": "2026-12-06-4",
+      "category": "日本のニュース",
+      "emoji": "🧪",
+      "title": "プラスチックを作る技術の展示会",
+      "body": "千葉県では12月1日から5日までプラスチックの国際展示会が予定されたよ。プラスチックは文房具や容器などにも使われる材料だよ。",
+      "quiz": {
+        "question": "展示会のテーマは？",
+        "options": [
+          "野菜",
+          "プラスチック",
+          "楽器"
+        ],
+        "answerIndex": 1,
+        "explanation": "プラスチックに関する国際展示会だよ。"
+      },
+      "source": "https://www.event-marketing.co.jp/weekly-schedule-20261130"
+    },
+    {
+      "id": "2026-12-06-5",
+      "category": "日本のニュース",
+      "emoji": "🍲",
+      "title": "全国の鍋料理が集まる週末",
+      "body": "12月5日と6日の首都圏のイベント情報では、全国の20種類以上の鍋料理を楽しめる催しが紹介されたよ。鍋料理には地域ごとに違う味や材料があるんだ。",
+      "quiz": {
+        "question": "紹介された料理は？",
+        "options": [
+          "ケーキだけ",
+          "パンだけ",
+          "全国の鍋料理"
+        ],
+        "answerIndex": 2,
+        "explanation": "全国のさまざまな鍋料理が紹介されたよ。"
+      },
+      "source": "https://tetsudo-ch.com/13046019.html"
+    },
+    {
+      "id": "2026-12-06-6",
+      "category": "世界のニュース",
+      "emoji": "🎸",
+      "title": "オーストラリアで音楽祭！",
+      "body": "12月5日にオーストラリアのシドニーで音楽祭が開かれたよ。たくさんの音楽グループが参加したんだ。南半球のオーストラリアでは12月は夏だよ。",
+      "quiz": {
+        "question": "オーストラリアの12月は何の季節？",
+        "options": [
+          "夏",
+          "冬",
+          "秋"
+        ],
+        "answerIndex": 0,
+        "explanation": "南半球では日本と季節が反対になるよ。"
+      },
+      "source": "https://www.theaureview.com/music/photo-gallery-good-things-festival-sydney-05-12-26/"
+    },
+    {
+      "id": "2026-12-06-7",
+      "category": "科学のニュース",
+      "emoji": "🐦",
+      "title": "4万年前の小さな鳥の彫刻！",
+      "body": "ドイツの洞窟で見つかった約4万年前の鳥の彫刻が紹介されたよ。マンモスの牙で作られた約2センチの小さな作品なんだ。昔の人も細かい形を作る技術を持っていたんだね。",
+      "quiz": {
+        "question": "鳥の彫刻の材料は？",
+        "options": [
+          "ガラス",
+          "マンモスの牙",
+          "プラスチック"
+        ],
+        "answerIndex": 1,
+        "explanation": "マンモスの牙を彫って作った作品だよ。"
+      },
+      "source": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"
+    }
+  ]
+}
