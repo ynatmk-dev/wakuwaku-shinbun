@@ -1,0 +1,79 @@
+{
+  "format": "wakuwaku-daily-news-v1",
+  "date": "2026-12-18",
+  "label": "2026年12月18日号",
+  "articles": [
+    {
+      "id": "jp-photo",
+      "category": "日本のニュース",
+      "emoji": "🔍",
+      "title": "虫めがね博士の写真が受賞！",
+      "body": "東京の保育園の写真コンテストで「虫めがね博士の大発見」という作品が賞をもらったよ。子どもたちの成長や可能性を写真で伝えるコンテストなんだ。みんなも虫めがねで身近なものを観察してみよう。",
+      "quiz": {
+        "question": "賞をもらった作品は何かな？",
+        "options": [
+          "雪だるまの絵",
+          "虫めがね博士の大発見",
+          "電車の模型"
+        ],
+        "answerIndex": 1,
+        "explanation": "虫めがね博士の大発見という写真作品だよ。"
+      },
+      "source": "https://ict-enews.net/2026/12/16sencorp-4/"
+    },
+    {
+      "id": "jp-dna",
+      "category": "日本のニュース",
+      "emoji": "🧬",
+      "title": "約8万人の子どものDNAを調査！",
+      "body": "日本の研究チームが約8万人の子どもの遺伝情報を調べたよ。DNAには体を作るための情報が入っているんだ。健康や成長と遺伝情報の関係を知るための研究だよ。",
+      "quiz": {
+        "question": "何人くらいの子どもの遺伝情報を調べたかな？",
+        "options": [
+          "80人",
+          "800人",
+          "8万人"
+        ],
+        "answerIndex": 2,
+        "explanation": "約8万人の子どもの遺伝情報を調べたよ。"
+      },
+      "source": "https://prtimes.jp/main/html/rd/p/000000048.000090531.html"
+    },
+    {
+      "id": "world-shrew",
+      "category": "世界のニュース",
+      "emoji": "🐾",
+      "title": "アメリカで新しい種類の哺乳類を発見！",
+      "body": "アメリカのコロラド州の山で、新しい種類のトガリネズミが見つかったよ。体の長さは約8センチの小さな動物なんだ。研究者が遺伝情報などを調べて、これまで知られていなかった種類だと確かめたよ。",
+      "quiz": {
+        "question": "新しく見つかった動物は何かな？",
+        "options": [
+          "トガリネズミ",
+          "ゾウ",
+          "ペンギン"
+        ],
+        "answerIndex": 0,
+        "explanation": "小さなトガリネズミの新種だよ。"
+      },
+      "source": "https://www.washingtonpost.com/nation/2026/12/16/shrews-you-can-use-first-new-land-mammal-discovered-us-decades/"
+    },
+    {
+      "id": "science-lobster",
+      "category": "科学のニュース",
+      "emoji": "🦞",
+      "title": "どうして青いロブスターがいるの？",
+      "body": "アメリカの大学が珍しい青いロブスターについて紹介したよ。ロブスターの殻の色には、色を作る物質などが関係しているんだ。遺伝子の変化によって、いつもとは違う色になることがあると考えられているよ。",
+      "quiz": {
+        "question": "珍しい殻の色に関係すると考えられているものは何かな？",
+        "options": [
+          "海の深さだけ",
+          "遺伝子の変化",
+          "足の数"
+        ],
+        "answerIndex": 1,
+        "explanation": "遺伝子の変化が殻の色に関係すると考えられているよ。"
+      },
+      "source": "https://news.northeastern.edu/2026/12/17/rare-colored-lobsters/"
+    }
+  ]
+}
